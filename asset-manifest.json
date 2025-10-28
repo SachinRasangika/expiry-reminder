@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/expiry-reminder/static/css/main.a690e2a9.css",
+    "main.js": "/expiry-reminder/static/js/main.34c380b6.js",
+    "static/js/453.eb570f4f.chunk.js": "/expiry-reminder/static/js/453.eb570f4f.chunk.js",
+    "index.html": "/expiry-reminder/index.html",
+    "main.a690e2a9.css.map": "/expiry-reminder/static/css/main.a690e2a9.css.map",
+    "main.34c380b6.js.map": "/expiry-reminder/static/js/main.34c380b6.js.map",
+    "453.eb570f4f.chunk.js.map": "/expiry-reminder/static/js/453.eb570f4f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a690e2a9.css",
+    "static/js/main.34c380b6.js"
+  ]
+}
